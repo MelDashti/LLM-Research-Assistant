@@ -1,0 +1,32 @@
+# CDK
+infrastructure/node_modules/
+infrastructure/cdk.out/
+infrastructure/*.js
+infrastructure/*.d.ts
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+backend/**/.venv/
+backend/**/venv/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
